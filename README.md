@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi 👋, I'm Mohamed Nisar
 
-<!--
-**mohamednisar7256-lgtm/mohamednisar7256-lgtm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### B.Sc. Artificial Intelligence and Data Science Student
 
-Here are some ideas to get you started:
+I'm interested in building AI-powered applications and learning new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+- 🎓 Artificial Intelligence and Data Science Student
+- 💻 Interested in Python, SQL, React, and Django
+- 🤖 Exploring Machine Learning and AI
+- 🌱 Continuously learning and building projects
+
+## 🛠️ Technical Skills
+- Python
+- SQL
+- React.js
+- Django
+- JavaScript
+- HTML & CSS
+- Machine Learning
+
+## 📌 Featured Project
+
+### AI CareerMatch
+An AI-powered career recommendation platform that analyzes resumes, identifies skill gaps, and recommends suitable job opportunities.
+
+- [Live Demo](https://ai-career-match-mu.vercel.app)
+- [GitHub Repository](https://github.com/mohamednisar7256-lgtm/AI-CareerMatch)
+
+## 📫 Connect With Me
+- Email: mohamednisar7256@gmail.com
+- GitHub: [@mohamednisar7256-lgtm](https://github.com/mohamednisar7256-lgtm)
+
+---
+⭐ Thanks for visiting my profile!
